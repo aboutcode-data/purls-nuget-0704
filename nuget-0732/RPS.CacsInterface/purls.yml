@@ -4,3 +4,8 @@
 - pkg:nuget/RPS.CacsInterface@2.0.0
 - pkg:nuget/RPS.CacsInterface@2.1.0
 - pkg:nuget/RPS.CacsInterface@2.1.1
+- pkg:nuget/RPS.CacsInterface@4.2.1
+- pkg:nuget/RPS.CacsInterface@4.2.2
+- pkg:nuget/RPS.CacsInterface@4.2.4
+- pkg:nuget/RPS.CacsInterface@4.2.7
+- pkg:nuget/RPS.CacsInterface@4.2.8
