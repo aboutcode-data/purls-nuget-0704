@@ -1,3 +1,4 @@
+- pkg:nuget/Codeworx.AspNetCore.Authentication.Introspection@11.0.0
 - pkg:nuget/Codeworx.AspNetCore.Authentication.Introspection@8.0.0-beta1-00000
 - pkg:nuget/Codeworx.AspNetCore.Authentication.Introspection@8.0.0-beta1-00001
 - pkg:nuget/Codeworx.AspNetCore.Authentication.Introspection@8.0.0-beta1-00002
