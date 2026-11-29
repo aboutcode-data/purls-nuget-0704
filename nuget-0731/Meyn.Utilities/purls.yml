@@ -1,4 +1,5 @@
 - pkg:nuget/Meyn.Utilities@1.0.0
+- pkg:nuget/Meyn.Utilities@10.2.2
 - pkg:nuget/Meyn.Utilities@2.0.0
 - pkg:nuget/Meyn.Utilities@3.0.0
 - pkg:nuget/Meyn.Utilities@3.1.0
