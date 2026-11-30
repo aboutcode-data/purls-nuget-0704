@@ -9,3 +9,6 @@
 - pkg:nuget/TKWF.Ext.RateLimiting@0.3.1-preview.0.150
 - pkg:nuget/TKWF.Ext.RateLimiting@0.3.1-preview.0.196
 - pkg:nuget/TKWF.Ext.RateLimiting@0.3.1-preview.0.38
+- pkg:nuget/TKWF.Ext.RateLimiting@0.3.2-preview.0.102
+- pkg:nuget/TKWF.Ext.RateLimiting@0.3.2-preview.0.135
+- pkg:nuget/TKWF.Ext.RateLimiting@0.3.2-preview.0.72
