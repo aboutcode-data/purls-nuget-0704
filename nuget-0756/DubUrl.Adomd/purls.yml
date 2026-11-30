@@ -247,6 +247,7 @@
 - pkg:nuget/DubUrl.Adomd@0.8.5
 - pkg:nuget/DubUrl.Adomd@0.8.6
 - pkg:nuget/DubUrl.Adomd@0.8.7
+- pkg:nuget/DubUrl.Adomd@0.80.0
 - pkg:nuget/DubUrl.Adomd@0.9.0
 - pkg:nuget/DubUrl.Adomd@0.9.1
 - pkg:nuget/DubUrl.Adomd@0.9.10
