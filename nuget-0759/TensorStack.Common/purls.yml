@@ -6,6 +6,7 @@
 - pkg:nuget/TensorStack.Common@0.14.8
 - pkg:nuget/TensorStack.Common@0.14.9
 - pkg:nuget/TensorStack.Common@0.15.3
+- pkg:nuget/TensorStack.Common@0.16.0
 - pkg:nuget/TensorStack.Common@0.2.1
 - pkg:nuget/TensorStack.Common@0.6.12
 - pkg:nuget/TensorStack.Common@0.6.9
