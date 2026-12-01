@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Vercel.HttpClients@11.0.168
 - pkg:nuget/Soenneker.Vercel.HttpClients@11.0.175
 - pkg:nuget/Soenneker.Vercel.HttpClients@11.0.178
+- pkg:nuget/Soenneker.Vercel.HttpClients@11.0.186
 - pkg:nuget/Soenneker.Vercel.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Vercel.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Vercel.HttpClients@4.0.128
