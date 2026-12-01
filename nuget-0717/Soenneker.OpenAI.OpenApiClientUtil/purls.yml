@@ -4,6 +4,9 @@
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.289
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.304
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.309
+- pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.316
+- pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.318
+- pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@11.0.319
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@4.0.108
 - pkg:nuget/Soenneker.OpenAI.OpenApiClientUtil@4.0.117
