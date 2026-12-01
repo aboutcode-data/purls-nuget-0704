@@ -1,0 +1,4 @@
+- pkg:nuget/NetFrameworkAISDK@0.0.6
+- pkg:nuget/NetFrameworkAISDK@0.0.8
+- pkg:nuget/NetFrameworkAISDK@0.1.0
+- pkg:nuget/NetFrameworkAISDK@0.1.4
