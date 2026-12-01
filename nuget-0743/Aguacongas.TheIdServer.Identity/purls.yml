@@ -39,6 +39,7 @@
 - pkg:nuget/Aguacongas.TheIdServer.Identity@1.1.2-preview1-0017
 - pkg:nuget/Aguacongas.TheIdServer.Identity@1.1.2-preview1-0019
 - pkg:nuget/Aguacongas.TheIdServer.Identity@10.0.0
+- pkg:nuget/Aguacongas.TheIdServer.Identity@11.1.1
 - pkg:nuget/Aguacongas.TheIdServer.Identity@2.0.0
 - pkg:nuget/Aguacongas.TheIdServer.Identity@2.0.0-preview1-0057
 - pkg:nuget/Aguacongas.TheIdServer.Identity@2.0.1
