@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Notion.OpenApiClient@11.0.153
 - pkg:nuget/Soenneker.Notion.OpenApiClient@11.0.155
 - pkg:nuget/Soenneker.Notion.OpenApiClient@11.0.159
+- pkg:nuget/Soenneker.Notion.OpenApiClient@11.0.169
 - pkg:nuget/Soenneker.Notion.OpenApiClient@4.0.1
 - pkg:nuget/Soenneker.Notion.OpenApiClient@4.0.102
 - pkg:nuget/Soenneker.Notion.OpenApiClient@4.0.11
