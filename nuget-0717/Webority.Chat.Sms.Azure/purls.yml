@@ -21,3 +21,4 @@
 - pkg:nuget/Webority.Chat.Sms.Azure@0.165.4
 - pkg:nuget/Webority.Chat.Sms.Azure@0.166.1
 - pkg:nuget/Webority.Chat.Sms.Azure@0.169.0
+- pkg:nuget/Webority.Chat.Sms.Azure@0.172.1
