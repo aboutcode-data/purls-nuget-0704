@@ -2561,6 +2561,7 @@
 - pkg:nuget/ArmoniK.Api.Common@3.30.0-wkrefactorrusttransportdropstonic.63.515d0086
 - pkg:nuget/ArmoniK.Api.Common@3.30.1-renovateangularnpm.1.e5ce897f
 - pkg:nuget/ArmoniK.Api.Common@3.30.1-renovategithubactions.1.57dc2134
+- pkg:nuget/ArmoniK.Api.Common@3.30.1-renovategithubactions.1.65cad9a0
 - pkg:nuget/ArmoniK.Api.Common@3.30.1-renovatejavamaven.1.76946328
 - pkg:nuget/ArmoniK.Api.Common@3.30.1-renovatenpmglobvulnerability.1.c9f88304
 - pkg:nuget/ArmoniK.Api.Common@3.30.1-renovatenpmprotobufjsvulnerability.1.fe249473
