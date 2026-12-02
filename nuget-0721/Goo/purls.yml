@@ -13,6 +13,7 @@
 - pkg:nuget/Goo@0.28.2
 - pkg:nuget/Goo@0.3.0
 - pkg:nuget/Goo@0.32.10
+- pkg:nuget/Goo@0.32.13
 - pkg:nuget/Goo@0.32.3
 - pkg:nuget/Goo@0.32.4
 - pkg:nuget/Goo@0.32.5
