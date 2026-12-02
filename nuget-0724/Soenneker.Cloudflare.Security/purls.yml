@@ -8,6 +8,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.586
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.588
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.591
+- pkg:nuget/Soenneker.Cloudflare.Security@11.0.600
+- pkg:nuget/Soenneker.Cloudflare.Security@11.0.603
+- pkg:nuget/Soenneker.Cloudflare.Security@11.0.605
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.100
