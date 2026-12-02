@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Extensions.IIdentity@11.0.539
 - pkg:nuget/Soenneker.Extensions.IIdentity@11.0.543
 - pkg:nuget/Soenneker.Extensions.IIdentity@11.0.546
+- pkg:nuget/Soenneker.Extensions.IIdentity@11.0.547
 - pkg:nuget/Soenneker.Extensions.IIdentity@3.0.10
 - pkg:nuget/Soenneker.Extensions.IIdentity@3.0.100
 - pkg:nuget/Soenneker.Extensions.IIdentity@3.0.101
