@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@11.0.146
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@11.0.161
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@11.0.166
+- pkg:nuget/Soenneker.Canva.OpenApiClientUtil@11.0.178
+- pkg:nuget/Soenneker.Canva.OpenApiClientUtil@11.0.180
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@4.0.103
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@4.0.110
 - pkg:nuget/Soenneker.Canva.OpenApiClientUtil@4.0.111
