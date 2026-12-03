@@ -1,3 +1,4 @@
+- pkg:nuget/LINGYUN.Abp.DataProtectionManagement.Application.Contracts@10.7.0
 - pkg:nuget/LINGYUN.Abp.DataProtectionManagement.Application.Contracts@8.1.1
 - pkg:nuget/LINGYUN.Abp.DataProtectionManagement.Application.Contracts@8.1.2
 - pkg:nuget/LINGYUN.Abp.DataProtectionManagement.Application.Contracts@8.1.3
