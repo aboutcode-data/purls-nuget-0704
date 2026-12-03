@@ -1,0 +1,4 @@
+- pkg:nuget/Stellaegis.Identity.Client@6.0.0
+- pkg:nuget/Stellaegis.Identity.Client@8.0.0
+- pkg:nuget/Stellaegis.Identity.Client@9.0.0
+- pkg:nuget/Stellaegis.Identity.Client@9.0.1
