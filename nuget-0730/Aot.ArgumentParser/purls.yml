@@ -4,3 +4,4 @@
 - pkg:nuget/Aot.ArgumentParser@1.1.1
 - pkg:nuget/Aot.ArgumentParser@1.2.0
 - pkg:nuget/Aot.ArgumentParser@1.3.0
+- pkg:nuget/Aot.ArgumentParser@2.0.0
