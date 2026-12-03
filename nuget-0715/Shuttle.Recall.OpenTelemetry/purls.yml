@@ -3,3 +3,4 @@
 - pkg:nuget/Shuttle.Recall.OpenTelemetry@17.0.0
 - pkg:nuget/Shuttle.Recall.OpenTelemetry@17.0.1
 - pkg:nuget/Shuttle.Recall.OpenTelemetry@18.0.0
+- pkg:nuget/Shuttle.Recall.OpenTelemetry@23.0.2
