@@ -219,6 +219,9 @@
 - pkg:nuget/Soenneker.Blob.Sas@11.0.3155
 - pkg:nuget/Soenneker.Blob.Sas@11.0.3156
 - pkg:nuget/Soenneker.Blob.Sas@11.0.3169
+- pkg:nuget/Soenneker.Blob.Sas@11.0.3174
+- pkg:nuget/Soenneker.Blob.Sas@11.0.3176
+- pkg:nuget/Soenneker.Blob.Sas@11.0.3177
 - pkg:nuget/Soenneker.Blob.Sas@2.0.1
 - pkg:nuget/Soenneker.Blob.Sas@2.0.2
 - pkg:nuget/Soenneker.Blob.Sas@2.0.215
