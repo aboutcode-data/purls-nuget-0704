@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.Utils.RegexCollection@1.0.7
 - pkg:nuget/Soenneker.Utils.RegexCollection@1.0.8
 - pkg:nuget/Soenneker.Utils.RegexCollection@1.0.9
+- pkg:nuget/Soenneker.Utils.RegexCollection@11.0.113
 - pkg:nuget/Soenneker.Utils.RegexCollection@2.0.1
 - pkg:nuget/Soenneker.Utils.RegexCollection@2.0.2
 - pkg:nuget/Soenneker.Utils.RegexCollection@2.0.30
