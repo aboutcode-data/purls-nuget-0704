@@ -8,6 +8,10 @@
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.602
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.603
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.604
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.609
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.610
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.615
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@11.0.619
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@4.0.129
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@4.0.162
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Suite@4.0.168
