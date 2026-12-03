@@ -29,6 +29,10 @@
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2761
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2763
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2765
+- pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2770
+- pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2773
+- pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2780
+- pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@11.0.2782
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.OpenApi.Suite@3.0.100
