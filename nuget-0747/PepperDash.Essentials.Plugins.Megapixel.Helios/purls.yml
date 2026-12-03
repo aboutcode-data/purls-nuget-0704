@@ -1,0 +1,7 @@
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-feat-mock-redundancy-pairs.1
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-feature-v3-migration-emulator-fixes.1
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-feature-v3-migration.2
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-fix-ordered-commands-after-power-on.1
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-fix-refresh-after-brightness.1
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-fix-request-timeout.1
+- pkg:nuget/PepperDash.Essentials.Plugins.Megapixel.Helios@3.0.0-fix-tolerate-unknown-enum-values.1
