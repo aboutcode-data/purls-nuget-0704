@@ -2,6 +2,9 @@
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.631
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.635
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.639
+- pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.645
+- pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.647
+- pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@11.0.653
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@3.0.1
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@3.0.10
 - pkg:nuget/Soenneker.Utils.Strings.DiceCoefficient@3.0.100
