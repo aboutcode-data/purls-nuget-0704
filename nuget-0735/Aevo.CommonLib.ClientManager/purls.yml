@@ -1,0 +1,4 @@
+- pkg:nuget/Aevo.CommonLib.ClientManager@10.0.0
+- pkg:nuget/Aevo.CommonLib.ClientManager@10.3.1-beta
+- pkg:nuget/Aevo.CommonLib.ClientManager@10.9.0-beta.1
+- pkg:nuget/Aevo.CommonLib.ClientManager@10.9.0-beta.2
