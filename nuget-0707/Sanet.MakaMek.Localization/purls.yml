@@ -56,3 +56,5 @@
 - pkg:nuget/Sanet.MakaMek.Localization@0.67.40-preview
 - pkg:nuget/Sanet.MakaMek.Localization@0.67.41-preview
 - pkg:nuget/Sanet.MakaMek.Localization@0.67.6-preview
+- pkg:nuget/Sanet.MakaMek.Localization@0.68.7-preview
+- pkg:nuget/Sanet.MakaMek.Localization@0.68.9-preview
