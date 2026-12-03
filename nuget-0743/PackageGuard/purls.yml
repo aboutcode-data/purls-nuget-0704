@@ -12,4 +12,5 @@
 - pkg:nuget/PackageGuard@2.1.1
 - pkg:nuget/PackageGuard@2.10.1
 - pkg:nuget/PackageGuard@2.11.2
+- pkg:nuget/PackageGuard@2.13.0
 - pkg:nuget/PackageGuard@2.7.0
