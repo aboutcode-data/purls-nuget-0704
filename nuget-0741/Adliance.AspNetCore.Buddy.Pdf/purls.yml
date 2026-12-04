@@ -1,4 +1,5 @@
 - pkg:nuget/Adliance.AspNetCore.Buddy.Pdf@10.0.0.5
+- pkg:nuget/Adliance.AspNetCore.Buddy.Pdf@10.1.0.6
 - pkg:nuget/Adliance.AspNetCore.Buddy.Pdf@4.0.1
 - pkg:nuget/Adliance.AspNetCore.Buddy.Pdf@4.0.10
 - pkg:nuget/Adliance.AspNetCore.Buddy.Pdf@4.0.2
