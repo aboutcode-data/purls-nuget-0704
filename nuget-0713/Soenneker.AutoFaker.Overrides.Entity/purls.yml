@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@11.0.944
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@11.0.945
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@11.0.951
+- pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@11.0.955
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@2.1.1
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@2.1.10
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Entity@2.1.11
