@@ -1,5 +1,6 @@
 - pkg:nuget/ZhileTime.Hope.VersionManagement.Application@11.0.0
 - pkg:nuget/ZhileTime.Hope.VersionManagement.Application@12.1.0
+- pkg:nuget/ZhileTime.Hope.VersionManagement.Application@13.1.0
 - pkg:nuget/ZhileTime.Hope.VersionManagement.Application@4.0.1
 - pkg:nuget/ZhileTime.Hope.VersionManagement.Application@4.1.0
 - pkg:nuget/ZhileTime.Hope.VersionManagement.Application@4.1.2
