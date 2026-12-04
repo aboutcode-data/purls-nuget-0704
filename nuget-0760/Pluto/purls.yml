@@ -116,6 +116,7 @@
 - pkg:nuget/Pluto@0.3.21-alpha
 - pkg:nuget/Pluto@0.3.22-alpha
 - pkg:nuget/Pluto@0.3.28-alpha
+- pkg:nuget/Pluto@0.3.29-alpha
 - pkg:nuget/Pluto@0.3.3-alpha
 - pkg:nuget/Pluto@0.3.4-alpha
 - pkg:nuget/Pluto@0.3.5-alpha
