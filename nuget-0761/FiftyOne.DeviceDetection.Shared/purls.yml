@@ -400,3 +400,4 @@
 - pkg:nuget/FiftyOne.DeviceDetection.Shared@4.5.63
 - pkg:nuget/FiftyOne.DeviceDetection.Shared@4.5.66
 - pkg:nuget/FiftyOne.DeviceDetection.Shared@4.5.99
+- pkg:nuget/FiftyOne.DeviceDetection.Shared@4.6.2
