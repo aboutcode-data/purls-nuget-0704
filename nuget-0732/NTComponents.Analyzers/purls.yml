@@ -11,3 +11,5 @@
 - pkg:nuget/NTComponents.Analyzers@2.0.2-preview.2
 - pkg:nuget/NTComponents.Analyzers@2.2.0-preview.1
 - pkg:nuget/NTComponents.Analyzers@2.2.1-preview.2
+- pkg:nuget/NTComponents.Analyzers@2.4.0
+- pkg:nuget/NTComponents.Analyzers@2.4.0-preview.1
