@@ -2,3 +2,4 @@
 - pkg:nuget/opencertserver.tpm@3.9.1
 - pkg:nuget/opencertserver.tpm@3.9.2
 - pkg:nuget/opencertserver.tpm@4.1.0
+- pkg:nuget/opencertserver.tpm@5.0.0-beta-93
