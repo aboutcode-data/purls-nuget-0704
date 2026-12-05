@@ -3,3 +3,4 @@
 - pkg:nuget/Compze.DocumentDb.Sqlite@0.5.0-alpha
 - pkg:nuget/Compze.DocumentDb.Sqlite@0.5.4-alpha
 - pkg:nuget/Compze.DocumentDb.Sqlite@0.5.5-alpha
+- pkg:nuget/Compze.DocumentDb.Sqlite@0.5.7-alpha
