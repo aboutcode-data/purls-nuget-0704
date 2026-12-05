@@ -256,5 +256,6 @@
 - pkg:nuget/Dapplo.Windows@3.24.2
 - pkg:nuget/Dapplo.Windows@3.25.2
 - pkg:nuget/Dapplo.Windows@3.26.3
+- pkg:nuget/Dapplo.Windows@3.33.2
 - pkg:nuget/Dapplo.Windows@3.8.2
 - pkg:nuget/Dapplo.Windows@3.9.2
