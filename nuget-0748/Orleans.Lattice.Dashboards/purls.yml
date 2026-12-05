@@ -1,4 +1,5 @@
 - pkg:nuget/Orleans.Lattice.Dashboards@10.0.0
+- pkg:nuget/Orleans.Lattice.Dashboards@10.5.0
 - pkg:nuget/Orleans.Lattice.Dashboards@4.0.0
 - pkg:nuget/Orleans.Lattice.Dashboards@6.0.1
 - pkg:nuget/Orleans.Lattice.Dashboards@6.2.0
