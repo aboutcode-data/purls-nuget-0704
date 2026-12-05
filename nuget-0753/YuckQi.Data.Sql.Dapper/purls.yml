@@ -36,6 +36,7 @@
 - pkg:nuget/YuckQi.Data.Sql.Dapper@1.5.1
 - pkg:nuget/YuckQi.Data.Sql.Dapper@1.5.2
 - pkg:nuget/YuckQi.Data.Sql.Dapper@1.5.3
+- pkg:nuget/YuckQi.Data.Sql.Dapper@10.5.1
 - pkg:nuget/YuckQi.Data.Sql.Dapper@2.0.0
 - pkg:nuget/YuckQi.Data.Sql.Dapper@2.1.0
 - pkg:nuget/YuckQi.Data.Sql.Dapper@2.1.1
