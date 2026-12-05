@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.119
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.122
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.123
+- pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.132
+- pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.134
+- pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.141
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@11.0.93
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@4.0.10
 - pkg:nuget/Soenneker.Utils.HttpClientCache.Ssrf@4.0.16
