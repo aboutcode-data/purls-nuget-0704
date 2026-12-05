@@ -197,3 +197,4 @@
 - pkg:nuget/CodeDesignPlus.Net.Redis.PubSub@1.0.0-beta.13947
 - pkg:nuget/CodeDesignPlus.Net.Redis.PubSub@1.0.0-beta.13984
 - pkg:nuget/CodeDesignPlus.Net.Redis.PubSub@1.0.0-beta.14025
+- pkg:nuget/CodeDesignPlus.Net.Redis.PubSub@1.0.0-rc.7140
