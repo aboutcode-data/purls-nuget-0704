@@ -154,3 +154,5 @@
 - pkg:nuget/CodeDesignPlus.Net.Redis.Cache@1.0.0-beta.14025
 - pkg:nuget/CodeDesignPlus.Net.Redis.Cache@1.0.0-beta.14088
 - pkg:nuget/CodeDesignPlus.Net.Redis.Cache@1.0.0-rc.7140
+- pkg:nuget/CodeDesignPlus.Net.Redis.Cache@10.0.0-beta.128
+- pkg:nuget/CodeDesignPlus.Net.Redis.Cache@10.0.0-beta.86
