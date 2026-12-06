@@ -88,6 +88,8 @@
 - pkg:nuget/Cratis.Chronicle.Aspire@19.207.0
 - pkg:nuget/Cratis.Chronicle.Aspire@19.207.1
 - pkg:nuget/Cratis.Chronicle.Aspire@19.21.1
+- pkg:nuget/Cratis.Chronicle.Aspire@19.212.3
+- pkg:nuget/Cratis.Chronicle.Aspire@19.212.9
 - pkg:nuget/Cratis.Chronicle.Aspire@19.23.1
 - pkg:nuget/Cratis.Chronicle.Aspire@19.24.1
 - pkg:nuget/Cratis.Chronicle.Aspire@19.29.3
