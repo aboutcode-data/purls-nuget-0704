@@ -4,3 +4,4 @@
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.3.17-alpha
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.3.7-alpha
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.4.1-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.4.8-alpha
