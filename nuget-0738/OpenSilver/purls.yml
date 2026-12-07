@@ -45,3 +45,5 @@
 - pkg:nuget/OpenSilver@3.2.2
 - pkg:nuget/OpenSilver@3.2.3
 - pkg:nuget/OpenSilver@3.3.0
+- pkg:nuget/OpenSilver@3.4.1
+- pkg:nuget/OpenSilver@3.5.0-preview-2026-12-04-002034-d34dde35
