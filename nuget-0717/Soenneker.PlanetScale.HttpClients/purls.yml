@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.53
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.54
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.55
+- pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.58
+- pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.60
+- pkg:nuget/Soenneker.PlanetScale.HttpClients@11.0.62
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@4.0.22
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@4.0.23
 - pkg:nuget/Soenneker.PlanetScale.HttpClients@4.0.3
