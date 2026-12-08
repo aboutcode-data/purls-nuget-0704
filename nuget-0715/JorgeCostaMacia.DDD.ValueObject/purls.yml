@@ -2,3 +2,5 @@
 - pkg:nuget/JorgeCostaMacia.DDD.ValueObject@11.0.1
 - pkg:nuget/JorgeCostaMacia.DDD.ValueObject@11.2.0
 - pkg:nuget/JorgeCostaMacia.DDD.ValueObject@11.2.4
+- pkg:nuget/JorgeCostaMacia.DDD.ValueObject@12.0.1-dev.18
+- pkg:nuget/JorgeCostaMacia.DDD.ValueObject@13.0.0
