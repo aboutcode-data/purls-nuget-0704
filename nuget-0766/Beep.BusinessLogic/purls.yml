@@ -23,6 +23,8 @@
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.182
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.186
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.205
+- pkg:nuget/Beep.BusinessLogic@1.0.1-build.218
+- pkg:nuget/Beep.BusinessLogic@1.0.1-build.221
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.25
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.30
 - pkg:nuget/Beep.BusinessLogic@1.0.1-build.31
