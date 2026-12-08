@@ -6,3 +6,4 @@
 - pkg:nuget/Cratis.OpenTelemetry@7.34.2
 - pkg:nuget/Cratis.OpenTelemetry@7.35.0
 - pkg:nuget/Cratis.OpenTelemetry@7.35.1
+- pkg:nuget/Cratis.OpenTelemetry@7.37.0
