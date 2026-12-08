@@ -205,8 +205,10 @@
 - pkg:nuget/Umbraco.Cms.Web.Website@17.5.0
 - pkg:nuget/Umbraco.Cms.Web.Website@17.8.0
 - pkg:nuget/Umbraco.Cms.Web.Website@18.3.0
+- pkg:nuget/Umbraco.Cms.Web.Website@18.3.3
 - pkg:nuget/Umbraco.Cms.Web.Website@18.4.0-rc2
 - pkg:nuget/Umbraco.Cms.Web.Website@19.0.0-beta1
+- pkg:nuget/Umbraco.Cms.Web.Website@19.0.0-rc4
 - pkg:nuget/Umbraco.Cms.Web.Website@9.0.0
 - pkg:nuget/Umbraco.Cms.Web.Website@9.0.0-rc001
 - pkg:nuget/Umbraco.Cms.Web.Website@9.0.0-rc002
