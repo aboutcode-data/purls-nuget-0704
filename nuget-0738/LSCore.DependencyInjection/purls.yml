@@ -1,5 +1,6 @@
 - pkg:nuget/LSCore.DependencyInjection@1.4.0
 - pkg:nuget/LSCore.DependencyInjection@1.4.1
+- pkg:nuget/LSCore.DependencyInjection@10.0.1
 - pkg:nuget/LSCore.DependencyInjection@9.0.1
 - pkg:nuget/LSCore.DependencyInjection@9.0.10
 - pkg:nuget/LSCore.DependencyInjection@9.0.11
