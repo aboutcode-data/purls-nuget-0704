@@ -12,6 +12,7 @@
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@10.0.71
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@11.0.0-preview.5.26304.4
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@11.0.10
+- pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@11.0.20
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@6.0.300
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@6.0.300-rc.1.1215
 - pkg:nuget/Microsoft.Maui.Graphics.Msi.x86@6.0.300-rc.2.1310
