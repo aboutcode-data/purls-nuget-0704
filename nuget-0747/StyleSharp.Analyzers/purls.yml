@@ -28,3 +28,4 @@
 - pkg:nuget/StyleSharp.Analyzers@4.0.5
 - pkg:nuget/StyleSharp.Analyzers@5.0.3
 - pkg:nuget/StyleSharp.Analyzers@5.1.4
+- pkg:nuget/StyleSharp.Analyzers@5.5.3
