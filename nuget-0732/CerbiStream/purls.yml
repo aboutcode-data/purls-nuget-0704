@@ -40,3 +40,4 @@
 - pkg:nuget/CerbiStream@1.1.9
 - pkg:nuget/CerbiStream@2.0.117
 - pkg:nuget/CerbiStream@2.0.118
+- pkg:nuget/CerbiStream@3.0.1
