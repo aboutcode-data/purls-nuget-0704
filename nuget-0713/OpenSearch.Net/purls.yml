@@ -8,3 +8,4 @@
 - pkg:nuget/OpenSearch.Net@1.7.0
 - pkg:nuget/OpenSearch.Net@1.7.1
 - pkg:nuget/OpenSearch.Net@1.8.0
+- pkg:nuget/OpenSearch.Net@2.4.0
