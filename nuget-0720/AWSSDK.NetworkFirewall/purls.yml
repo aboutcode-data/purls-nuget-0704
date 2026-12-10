@@ -907,3 +907,4 @@
 - pkg:nuget/AWSSDK.NetworkFirewall@4.0.7.1
 - pkg:nuget/AWSSDK.NetworkFirewall@4.0.7.5
 - pkg:nuget/AWSSDK.NetworkFirewall@4.0.8
+- pkg:nuget/AWSSDK.NetworkFirewall@4.1.3.3
