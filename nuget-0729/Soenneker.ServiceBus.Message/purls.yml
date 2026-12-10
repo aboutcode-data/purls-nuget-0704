@@ -349,6 +349,9 @@
 - pkg:nuget/Soenneker.ServiceBus.Message@11.0.3259
 - pkg:nuget/Soenneker.ServiceBus.Message@11.0.3265
 - pkg:nuget/Soenneker.ServiceBus.Message@11.0.3273
+- pkg:nuget/Soenneker.ServiceBus.Message@11.0.3274
+- pkg:nuget/Soenneker.ServiceBus.Message@11.0.3277
+- pkg:nuget/Soenneker.ServiceBus.Message@11.0.3278
 - pkg:nuget/Soenneker.ServiceBus.Message@2.1.10
 - pkg:nuget/Soenneker.ServiceBus.Message@2.1.100
 - pkg:nuget/Soenneker.ServiceBus.Message@2.1.1000
