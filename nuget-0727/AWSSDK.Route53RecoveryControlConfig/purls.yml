@@ -804,3 +804,4 @@
 - pkg:nuget/AWSSDK.Route53RecoveryControlConfig@4.0.2.32
 - pkg:nuget/AWSSDK.Route53RecoveryControlConfig@4.0.3.10
 - pkg:nuget/AWSSDK.Route53RecoveryControlConfig@4.0.3.5
+- pkg:nuget/AWSSDK.Route53RecoveryControlConfig@4.1.0.5
