@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.358
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.362
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.363
+- pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.374
+- pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.376
+- pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@11.0.378
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@3.0.1
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@3.0.10
 - pkg:nuget/Soenneker.Entra.Middlewares.JwtAuth.Functions@3.0.11
