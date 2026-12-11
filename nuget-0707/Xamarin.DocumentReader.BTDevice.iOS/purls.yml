@@ -41,6 +41,7 @@
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.11.215-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.11.217-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.11.220-rc
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.12.227-nightly
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.7.42-beta
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.8.108-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.iOS@9.8.49-rc
