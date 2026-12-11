@@ -6,3 +6,8 @@
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.4.1-alpha
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.4.19-alpha
 - pkg:nuget/Compze.Serialization.SystemTextJson@0.4.8-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.6.1-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.7.3-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.8.0-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.8.1-alpha
+- pkg:nuget/Compze.Serialization.SystemTextJson@0.8.2-alpha
