@@ -1244,3 +1244,6 @@
 - pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.20.2585-github-actions
 - pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.20.2588-main
 - pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.20.2593-github-actions
+- pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.20.2612-main
+- pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.20.2613-main
+- pkg:nuget/FunFair.BuildVersion.Interfaces@6.2.21.2617-main
