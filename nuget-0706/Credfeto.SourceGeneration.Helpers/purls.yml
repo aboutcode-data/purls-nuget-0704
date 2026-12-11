@@ -1,3 +1,6 @@
+- pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.10.646-main
+- pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.10.653-main
+- pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.10.654-main
 - pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.3.202-source-generati
 - pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.3.203-source-generati
 - pkg:nuget/Credfeto.SourceGeneration.Helpers@0.0.3.204-main
