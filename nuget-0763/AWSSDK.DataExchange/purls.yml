@@ -1066,3 +1066,4 @@
 - pkg:nuget/AWSSDK.DataExchange@4.0.6.1
 - pkg:nuget/AWSSDK.DataExchange@4.0.6.10
 - pkg:nuget/AWSSDK.DataExchange@4.0.6.5
+- pkg:nuget/AWSSDK.DataExchange@4.1.0.6
