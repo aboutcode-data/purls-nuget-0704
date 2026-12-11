@@ -1,5 +1,6 @@
 - pkg:nuget/Serenity.Demo.BasicSamples@10.1.0
 - pkg:nuget/Serenity.Demo.BasicSamples@10.1.5
+- pkg:nuget/Serenity.Demo.BasicSamples@10.14.0
 - pkg:nuget/Serenity.Demo.BasicSamples@10.2.3
 - pkg:nuget/Serenity.Demo.BasicSamples@10.2.7
 - pkg:nuget/Serenity.Demo.BasicSamples@10.3.3
