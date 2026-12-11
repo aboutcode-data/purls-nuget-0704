@@ -1186,3 +1186,4 @@
 - pkg:nuget/AWSSDK.Amplify@4.0.3.23
 - pkg:nuget/AWSSDK.Amplify@4.0.3.24
 - pkg:nuget/AWSSDK.Amplify@4.0.4.4
+- pkg:nuget/AWSSDK.Amplify@4.1.0.6
