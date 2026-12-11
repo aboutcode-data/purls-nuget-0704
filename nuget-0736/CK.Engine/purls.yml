@@ -14,3 +14,4 @@
 - pkg:nuget/CK.Engine@32.1.1
 - pkg:nuget/CK.Engine@33.0.0
 - pkg:nuget/CK.Engine@33.1.1
+- pkg:nuget/CK.Engine@35.0.0
