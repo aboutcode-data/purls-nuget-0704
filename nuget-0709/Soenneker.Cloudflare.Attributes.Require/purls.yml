@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@11.0.510
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@11.0.522
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@11.0.523
+- pkg:nuget/Soenneker.Cloudflare.Attributes.Require@11.0.528
+- pkg:nuget/Soenneker.Cloudflare.Attributes.Require@11.0.529
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Attributes.Require@3.0.11
