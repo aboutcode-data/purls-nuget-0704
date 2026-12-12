@@ -1031,6 +1031,7 @@
 - pkg:nuget/OpenTAP@9.36.0-beta.14%2B2a8830c0
 - pkg:nuget/OpenTAP@9.36.0-beta.22%2B95ca5bf0
 - pkg:nuget/OpenTAP@9.36.0-beta.26%2B7062d369
+- pkg:nuget/OpenTAP@9.36.0-beta.27%2B0e95bf87
 - pkg:nuget/OpenTAP@9.36.0-beta.4
 - pkg:nuget/OpenTAP@9.36.0-beta.8%2B054dee5a
 - pkg:nuget/OpenTAP@9.36.0-beta.9%2Bda46f506
