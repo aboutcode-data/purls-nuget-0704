@@ -45,6 +45,8 @@
 - pkg:nuget/Soenneker.Flywheel.Communication@11.0.691
 - pkg:nuget/Soenneker.Flywheel.Communication@11.0.694
 - pkg:nuget/Soenneker.Flywheel.Communication@11.0.696
+- pkg:nuget/Soenneker.Flywheel.Communication@11.0.697
+- pkg:nuget/Soenneker.Flywheel.Communication@11.0.699
 - pkg:nuget/Soenneker.Flywheel.Communication@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Communication@5.0.106
 - pkg:nuget/Soenneker.Flywheel.Communication@5.0.114
