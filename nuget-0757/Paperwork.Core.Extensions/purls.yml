@@ -1,1 +1,3 @@
+- pkg:nuget/Paperwork.Core.Extensions@9.12.1
 - pkg:nuget/Paperwork.Core.Extensions@9.7.4.4
+- pkg:nuget/Paperwork.Core.Extensions@9.9.0
