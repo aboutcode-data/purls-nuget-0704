@@ -3,3 +3,5 @@
 - pkg:nuget/EraTech.AIManagement.Client.Web@2.2.34
 - pkg:nuget/EraTech.AIManagement.Client.Web@2.2.39
 - pkg:nuget/EraTech.AIManagement.Client.Web@2.2.45
+- pkg:nuget/EraTech.AIManagement.Client.Web@2.4.1
+- pkg:nuget/EraTech.AIManagement.Client.Web@2.4.2
