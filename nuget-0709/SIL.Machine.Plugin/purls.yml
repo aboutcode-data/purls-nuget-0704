@@ -82,3 +82,4 @@
 - pkg:nuget/SIL.Machine.Plugin@3.7.3
 - pkg:nuget/SIL.Machine.Plugin@3.7.4
 - pkg:nuget/SIL.Machine.Plugin@3.8.2
+- pkg:nuget/SIL.Machine.Plugin@3.9.8
