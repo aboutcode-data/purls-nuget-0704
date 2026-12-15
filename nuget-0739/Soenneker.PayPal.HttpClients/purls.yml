@@ -17,6 +17,9 @@
 - pkg:nuget/Soenneker.PayPal.HttpClients@11.0.206
 - pkg:nuget/Soenneker.PayPal.HttpClients@11.0.213
 - pkg:nuget/Soenneker.PayPal.HttpClients@11.0.214
+- pkg:nuget/Soenneker.PayPal.HttpClients@11.0.220
+- pkg:nuget/Soenneker.PayPal.HttpClients@11.0.223
+- pkg:nuget/Soenneker.PayPal.HttpClients@11.0.227
 - pkg:nuget/Soenneker.PayPal.HttpClients@4.0.103
 - pkg:nuget/Soenneker.PayPal.HttpClients@4.0.111
 - pkg:nuget/Soenneker.PayPal.HttpClients@4.0.119
