@@ -28,3 +28,4 @@
 - pkg:nuget/Webority.Chat.AspNetCore@0.187.4
 - pkg:nuget/Webority.Chat.AspNetCore@0.188.0
 - pkg:nuget/Webority.Chat.AspNetCore@0.188.2
+- pkg:nuget/Webority.Chat.AspNetCore@0.193.1
