@@ -14,6 +14,10 @@
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.345
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.356
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.363
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.369
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.371
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.373
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@11.0.376
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@4.0.104
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@4.0.120
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind.Manifest.Suite@4.0.135
