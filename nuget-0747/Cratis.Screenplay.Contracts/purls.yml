@@ -51,4 +51,6 @@
 - pkg:nuget/Cratis.Screenplay.Contracts@7.17.4
 - pkg:nuget/Cratis.Screenplay.Contracts@7.17.7
 - pkg:nuget/Cratis.Screenplay.Contracts@7.18.1
+- pkg:nuget/Cratis.Screenplay.Contracts@7.22.0
+- pkg:nuget/Cratis.Screenplay.Contracts@7.27.0
 - pkg:nuget/Cratis.Screenplay.Contracts@7.5.0
