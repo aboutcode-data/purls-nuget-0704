@@ -13,6 +13,8 @@
 - pkg:nuget/Soenneker.Html.Client@11.0.1203
 - pkg:nuget/Soenneker.Html.Client@11.0.1205
 - pkg:nuget/Soenneker.Html.Client@11.0.1212
+- pkg:nuget/Soenneker.Html.Client@11.0.1214
+- pkg:nuget/Soenneker.Html.Client@11.0.1215
 - pkg:nuget/Soenneker.Html.Client@2.1.1
 - pkg:nuget/Soenneker.Html.Client@2.1.10
 - pkg:nuget/Soenneker.Html.Client@2.1.11
