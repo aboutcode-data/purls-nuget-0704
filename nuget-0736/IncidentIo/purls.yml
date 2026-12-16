@@ -15,5 +15,7 @@
 - pkg:nuget/IncidentIo@4.15.0
 - pkg:nuget/IncidentIo@4.17.0
 - pkg:nuget/IncidentIo@4.22.0
+- pkg:nuget/IncidentIo@4.23.0
+- pkg:nuget/IncidentIo@4.24.0
 - pkg:nuget/IncidentIo@4.3.0
 - pkg:nuget/IncidentIo@4.7.0
