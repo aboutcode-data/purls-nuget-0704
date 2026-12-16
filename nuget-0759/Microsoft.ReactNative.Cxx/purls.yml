@@ -540,6 +540,7 @@
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.81.11
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.81.2
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.81.24
+- pkg:nuget/Microsoft.ReactNative.Cxx@0.81.46
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.82.0-preview.10
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.82.0-preview.8
 - pkg:nuget/Microsoft.ReactNative.Cxx@0.82.5

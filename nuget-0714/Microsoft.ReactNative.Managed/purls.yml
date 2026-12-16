@@ -425,3 +425,4 @@
 - pkg:nuget/Microsoft.ReactNative.Managed@0.81.11
 - pkg:nuget/Microsoft.ReactNative.Managed@0.81.2
 - pkg:nuget/Microsoft.ReactNative.Managed@0.81.24
+- pkg:nuget/Microsoft.ReactNative.Managed@0.81.46
