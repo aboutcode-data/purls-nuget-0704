@@ -90,5 +90,6 @@
 - pkg:nuget/Cratis.CodeAnalysis@25.3.0
 - pkg:nuget/Cratis.CodeAnalysis@25.31.1
 - pkg:nuget/Cratis.CodeAnalysis@25.48.0
+- pkg:nuget/Cratis.CodeAnalysis@25.65.0
 - pkg:nuget/Cratis.CodeAnalysis@25.8.3
 - pkg:nuget/Cratis.CodeAnalysis@25.8.4
