@@ -419,6 +419,7 @@
 - pkg:nuget/GemBox.Bundle@2026.12.104
 - pkg:nuget/GemBox.Bundle@2026.12.109
 - pkg:nuget/GemBox.Bundle@2026.12.112
+- pkg:nuget/GemBox.Bundle@2026.12.116
 - pkg:nuget/GemBox.Bundle@2026.2.112
 - pkg:nuget/GemBox.Bundle@2026.2.137
 - pkg:nuget/GemBox.Bundle@2026.3.126
