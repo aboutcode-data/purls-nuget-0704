@@ -1,6 +1,7 @@
 - pkg:nuget/Paperwork.CLI@1.0.0
 - pkg:nuget/Paperwork.CLI@1.1.0
 - pkg:nuget/Paperwork.CLI@1.2.0
+- pkg:nuget/Paperwork.CLI@9.12.2
 - pkg:nuget/Paperwork.CLI@9.7.4.2
 - pkg:nuget/Paperwork.CLI@9.7.4.5
 - pkg:nuget/Paperwork.CLI@9.8.2.1
