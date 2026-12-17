@@ -563,6 +563,7 @@
 - pkg:nuget/Pulumi.AzureAD@6.12.0-alpha.1796864463
 - pkg:nuget/Pulumi.AzureAD@6.12.0-alpha.1797029418
 - pkg:nuget/Pulumi.AzureAD@6.12.0-alpha.1797302737
+- pkg:nuget/Pulumi.AzureAD@6.12.0-alpha.1797450598
 - pkg:nuget/Pulumi.AzureAD@6.2.0
 - pkg:nuget/Pulumi.AzureAD@6.2.0-alpha.1737091216
 - pkg:nuget/Pulumi.AzureAD@6.2.0-alpha.1737474211
