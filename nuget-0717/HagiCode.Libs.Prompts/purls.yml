@@ -1,4 +1,5 @@
 - pkg:nuget/HagiCode.Libs.Prompts@0.11.1
+- pkg:nuget/HagiCode.Libs.Prompts@0.12.2-dev.228.1
 - pkg:nuget/HagiCode.Libs.Prompts@0.2.6-dev.87.1
 - pkg:nuget/HagiCode.Libs.Prompts@0.2.6-dev.88.1
 - pkg:nuget/HagiCode.Libs.Prompts@0.3.1
