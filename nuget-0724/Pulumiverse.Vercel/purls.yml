@@ -34,6 +34,9 @@
 - pkg:nuget/Pulumiverse.Vercel@3.3.0-alpha.1751864472
 - pkg:nuget/Pulumiverse.Vercel@3.3.0-alpha.1757359226
 - pkg:nuget/Pulumiverse.Vercel@3.3.0-alpha.1757362051
+- pkg:nuget/Pulumiverse.Vercel@5.32.2
+- pkg:nuget/Pulumiverse.Vercel@5.33.0
+- pkg:nuget/Pulumiverse.Vercel@5.33.0-alpha.1797434209
 - pkg:nuget/Pulumiverse.Vercel@5.5.0-alpha.1791984471
 - pkg:nuget/Pulumiverse.Vercel@5.5.0-alpha.1791984478
 - pkg:nuget/Pulumiverse.Vercel@5.5.0-alpha.1791984485
