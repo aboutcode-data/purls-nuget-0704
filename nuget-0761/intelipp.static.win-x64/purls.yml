@@ -24,3 +24,4 @@
 - pkg:nuget/intelipp.static.win-x64@2022.0.0.795
 - pkg:nuget/intelipp.static.win-x64@2022.1.0.636
 - pkg:nuget/intelipp.static.win-x64@2022.2.0.575
+- pkg:nuget/intelipp.static.win-x64@2026.2.0.420
