@@ -34,6 +34,7 @@
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.11.16.13419
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.11.18.14105
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.11.2.12414
+- pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.12.17.15219
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.3.18.6150
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.3.28.6281
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors.Identity@2026.4.17.6672
