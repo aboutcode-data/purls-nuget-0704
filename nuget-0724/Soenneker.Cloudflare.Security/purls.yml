@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.643
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.648
 - pkg:nuget/Soenneker.Cloudflare.Security@11.0.656
+- pkg:nuget/Soenneker.Cloudflare.Security@11.0.658
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Security@3.0.100
