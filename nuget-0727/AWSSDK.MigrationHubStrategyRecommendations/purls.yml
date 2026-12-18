@@ -748,3 +748,4 @@
 - pkg:nuget/AWSSDK.MigrationHubStrategyRecommendations@4.0.100.8
 - pkg:nuget/AWSSDK.MigrationHubStrategyRecommendations@4.0.2.5
 - pkg:nuget/AWSSDK.MigrationHubStrategyRecommendations@4.1.0
+- pkg:nuget/AWSSDK.MigrationHubStrategyRecommendations@4.1.100.1
