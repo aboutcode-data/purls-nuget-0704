@@ -1732,6 +1732,7 @@
 - pkg:nuget/HotChocolate@16.8.0-p.4
 - pkg:nuget/HotChocolate@16.8.0-p.8
 - pkg:nuget/HotChocolate@16.8.0-p.9
+- pkg:nuget/HotChocolate@16.8.3-p.1
 - pkg:nuget/HotChocolate@9.0.0
 - pkg:nuget/HotChocolate@9.0.0-preview.1
 - pkg:nuget/HotChocolate@9.0.0-preview.10
