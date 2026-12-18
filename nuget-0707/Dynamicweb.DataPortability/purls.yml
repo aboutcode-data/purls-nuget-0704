@@ -277,8 +277,10 @@
 - pkg:nuget/Dynamicweb.DataPortability@10.27.8
 - pkg:nuget/Dynamicweb.DataPortability@10.28.10
 - pkg:nuget/Dynamicweb.DataPortability@10.28.16
+- pkg:nuget/Dynamicweb.DataPortability@10.28.20
 - pkg:nuget/Dynamicweb.DataPortability@10.29.16
 - pkg:nuget/Dynamicweb.DataPortability@10.29.17
+- pkg:nuget/Dynamicweb.DataPortability@10.29.18
 - pkg:nuget/Dynamicweb.DataPortability@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.DataPortability@10.29.8
 - pkg:nuget/Dynamicweb.DataPortability@10.3.0
@@ -292,6 +294,7 @@
 - pkg:nuget/Dynamicweb.DataPortability@10.3.7
 - pkg:nuget/Dynamicweb.DataPortability@10.3.8
 - pkg:nuget/Dynamicweb.DataPortability@10.3.9
+- pkg:nuget/Dynamicweb.DataPortability@10.30.12
 - pkg:nuget/Dynamicweb.DataPortability@10.30.4
 - pkg:nuget/Dynamicweb.DataPortability@10.30.7
 - pkg:nuget/Dynamicweb.DataPortability@10.30.8
