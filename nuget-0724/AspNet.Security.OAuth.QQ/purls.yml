@@ -1,6 +1,7 @@
 - pkg:nuget/AspNet.Security.OAuth.QQ@1.0.0
 - pkg:nuget/AspNet.Security.OAuth.QQ@1.0.0-rc2-final
 - pkg:nuget/AspNet.Security.OAuth.QQ@1.0.1
+- pkg:nuget/AspNet.Security.OAuth.QQ@11.0.1
 - pkg:nuget/AspNet.Security.OAuth.QQ@2.0.0
 - pkg:nuget/AspNet.Security.OAuth.QQ@2.0.0-rc2-final
 - pkg:nuget/AspNet.Security.OAuth.QQ@2.0.1
