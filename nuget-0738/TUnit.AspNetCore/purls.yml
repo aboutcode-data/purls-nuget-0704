@@ -36,3 +36,5 @@
 - pkg:nuget/TUnit.AspNetCore@1.90.1
 - pkg:nuget/TUnit.AspNetCore@1.90.3
 - pkg:nuget/TUnit.AspNetCore@1.91.1
+- pkg:nuget/TUnit.AspNetCore@1.95.2
+- pkg:nuget/TUnit.AspNetCore@1.95.3
