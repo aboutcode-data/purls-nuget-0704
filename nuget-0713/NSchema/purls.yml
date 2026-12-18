@@ -14,4 +14,5 @@
 - pkg:nuget/NSchema@4.3.0
 - pkg:nuget/NSchema@4.4.0
 - pkg:nuget/NSchema@5.0.0-alpha.5
+- pkg:nuget/NSchema@5.15.0
 - pkg:nuget/NSchema@5.4.0
