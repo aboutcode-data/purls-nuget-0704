@@ -235,3 +235,4 @@
 - pkg:nuget/DotNetCore.RabbitMQ@20.27.0
 - pkg:nuget/DotNetCore.RabbitMQ@21.0.0
 - pkg:nuget/DotNetCore.RabbitMQ@21.1.0
+- pkg:nuget/DotNetCore.RabbitMQ@22.0.0

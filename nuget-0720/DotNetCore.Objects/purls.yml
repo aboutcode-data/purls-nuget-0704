@@ -345,6 +345,7 @@
 - pkg:nuget/DotNetCore.Objects@20.27.0
 - pkg:nuget/DotNetCore.Objects@21.0.0
 - pkg:nuget/DotNetCore.Objects@21.1.0
+- pkg:nuget/DotNetCore.Objects@22.0.0
 - pkg:nuget/DotNetCore.Objects@3.0.0
 - pkg:nuget/DotNetCore.Objects@5.0.0
 - pkg:nuget/DotNetCore.Objects@5.2.0
