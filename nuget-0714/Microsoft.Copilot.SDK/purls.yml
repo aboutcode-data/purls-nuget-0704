@@ -7,6 +7,7 @@
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.15-preview.0
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.15-preview.1
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.15-preview.2
+- pkg:nuget/Microsoft.Copilot.SDK@2.0.16-preview.1
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.2-preview.6
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.2-unstable.45286541461.g05667ac
 - pkg:nuget/Microsoft.Copilot.SDK@2.0.3-preview.0
