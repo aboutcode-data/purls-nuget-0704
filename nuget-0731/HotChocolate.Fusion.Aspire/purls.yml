@@ -447,4 +447,5 @@
 - pkg:nuget/HotChocolate.Fusion.Aspire@16.8.0-p.7
 - pkg:nuget/HotChocolate.Fusion.Aspire@16.8.0-p.8
 - pkg:nuget/HotChocolate.Fusion.Aspire@16.8.0-p.9
+- pkg:nuget/HotChocolate.Fusion.Aspire@16.8.3
 - pkg:nuget/HotChocolate.Fusion.Aspire@16.8.3-p.1
