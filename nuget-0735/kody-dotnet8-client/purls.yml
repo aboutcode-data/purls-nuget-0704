@@ -15,4 +15,5 @@
 - pkg:nuget/kody-dotnet8-client@1.5.9
 - pkg:nuget/kody-dotnet8-client@1.6.0
 - pkg:nuget/kody-dotnet8-client@1.6.3
+- pkg:nuget/kody-dotnet8-client@1.8.20
 - pkg:nuget/kody-dotnet8-client@240918.1449.0
