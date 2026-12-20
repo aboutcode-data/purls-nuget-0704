@@ -79,6 +79,7 @@
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.292
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.304
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.306
+- pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.307
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.43
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.45
 - pkg:nuget/EmailHippo.Assess.Api.Entities@1.1.46
