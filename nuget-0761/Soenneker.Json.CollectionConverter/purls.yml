@@ -156,6 +156,7 @@
 - pkg:nuget/Soenneker.Json.CollectionConverter@11.0.879
 - pkg:nuget/Soenneker.Json.CollectionConverter@11.0.883
 - pkg:nuget/Soenneker.Json.CollectionConverter@11.0.885
+- pkg:nuget/Soenneker.Json.CollectionConverter@11.0.896
 - pkg:nuget/Soenneker.Json.CollectionConverter@2.0.1
 - pkg:nuget/Soenneker.Json.CollectionConverter@2.0.155
 - pkg:nuget/Soenneker.Json.CollectionConverter@2.0.156
