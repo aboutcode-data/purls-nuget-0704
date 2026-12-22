@@ -478,3 +478,5 @@
 - pkg:nuget/IPTables.Net@0.9.3
 - pkg:nuget/IPTables.Net@0.9.3-cibuild0004
 - pkg:nuget/IPTables.Net@0.9.5-cibuild0005
+- pkg:nuget/IPTables.Net@0.9.6-feat-more-tests-and-improvements.run-129-1
+- pkg:nuget/IPTables.Net@0.9.6-feat-more-tests-and-improvements.run-130-1
