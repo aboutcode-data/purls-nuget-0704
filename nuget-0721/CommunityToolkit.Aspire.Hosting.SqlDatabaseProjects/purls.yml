@@ -16,6 +16,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@17.0.1-beta.1093
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@17.0.1-beta.1222
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@17.0.1-beta.1224
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@9.0.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@9.0.0-beta.63
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects@9.0.0-beta.66
