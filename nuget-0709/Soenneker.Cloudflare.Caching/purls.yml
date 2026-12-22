@@ -24,6 +24,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Caching@11.0.658
 - pkg:nuget/Soenneker.Cloudflare.Caching@11.0.664
 - pkg:nuget/Soenneker.Cloudflare.Caching@11.0.671
+- pkg:nuget/Soenneker.Cloudflare.Caching@11.0.681
+- pkg:nuget/Soenneker.Cloudflare.Caching@11.0.682
+- pkg:nuget/Soenneker.Cloudflare.Caching@11.0.683
 - pkg:nuget/Soenneker.Cloudflare.Caching@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Caching@3.0.100
 - pkg:nuget/Soenneker.Cloudflare.Caching@3.0.101
