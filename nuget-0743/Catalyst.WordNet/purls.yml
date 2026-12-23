@@ -74,6 +74,8 @@
 - pkg:nuget/Catalyst.WordNet@1.0.54164
 - pkg:nuget/Catalyst.WordNet@1.0.63843
 - pkg:nuget/Catalyst.WordNet@26.10.6514
+- pkg:nuget/Catalyst.WordNet@26.12.9694
+- pkg:nuget/Catalyst.WordNet@26.12.9830
 - pkg:nuget/Catalyst.WordNet@26.3.60
 - pkg:nuget/Catalyst.WordNet@26.5.1012
 - pkg:nuget/Catalyst.WordNet@26.6.1528
