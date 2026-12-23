@@ -35,6 +35,7 @@
 - pkg:nuget/GoCardless@11.0.2
 - pkg:nuget/GoCardless@11.6.0
 - pkg:nuget/GoCardless@11.7.0
+- pkg:nuget/GoCardless@11.9.1
 - pkg:nuget/GoCardless@2.0.0
 - pkg:nuget/GoCardless@2.0.1
 - pkg:nuget/GoCardless@2.0.2
