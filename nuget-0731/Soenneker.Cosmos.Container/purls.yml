@@ -337,6 +337,7 @@
 - pkg:nuget/Soenneker.Cosmos.Container@11.0.2686
 - pkg:nuget/Soenneker.Cosmos.Container@11.0.2690
 - pkg:nuget/Soenneker.Cosmos.Container@11.0.2692
+- pkg:nuget/Soenneker.Cosmos.Container@11.0.2704
 - pkg:nuget/Soenneker.Cosmos.Container@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Container@2.0.2
 - pkg:nuget/Soenneker.Cosmos.Container@2.0.3
