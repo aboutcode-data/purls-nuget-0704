@@ -39,4 +39,5 @@
 - pkg:nuget/PostHog@2.31.3
 - pkg:nuget/PostHog@2.32.0
 - pkg:nuget/PostHog@2.32.2
+- pkg:nuget/PostHog@2.34.1
 - pkg:nuget/PostHog@2.8.1
