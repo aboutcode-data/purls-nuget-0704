@@ -25,4 +25,12 @@
 - pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.46275841265
 - pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.47047899479
 - pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.47352326137
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.48391499522
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.48892474933
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.49028745818
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.49428842848
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.49696528910
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.50051148215
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.50481707207
+- pkg:nuget/RawCef.Binaries.Linux32.Debug@1000.0.0-cef.101.0.18.ci.51069184426
 - pkg:nuget/RawCef.Binaries.Linux32.Debug@101.0.18
