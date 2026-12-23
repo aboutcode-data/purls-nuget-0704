@@ -22,6 +22,9 @@
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.353
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.355
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.359
+- pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.365
+- pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.367
+- pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@11.0.368
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.Intercom.OpenApiClientUtil@4.0.125
