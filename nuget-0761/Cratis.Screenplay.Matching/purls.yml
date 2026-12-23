@@ -27,4 +27,6 @@
 - pkg:nuget/Cratis.Screenplay.Matching@7.33.1
 - pkg:nuget/Cratis.Screenplay.Matching@7.36.0
 - pkg:nuget/Cratis.Screenplay.Matching@7.39.0
+- pkg:nuget/Cratis.Screenplay.Matching@7.42.0
+- pkg:nuget/Cratis.Screenplay.Matching@7.45.1
 - pkg:nuget/Cratis.Screenplay.Matching@7.5.0
