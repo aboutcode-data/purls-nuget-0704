@@ -10,6 +10,10 @@
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.150
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.157
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.162
+- pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.180
+- pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.183
+- pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.185
+- pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.187
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@11.0.98
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@4.0.38
 - pkg:nuget/Soenneker.Figma.OpenApiClientUtil@4.0.49

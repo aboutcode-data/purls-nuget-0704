@@ -16,6 +16,10 @@
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.267
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.269
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.294
+- pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.303
+- pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.305
+- pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.306
+- pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@11.0.308
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@4.0.108
 - pkg:nuget/Soenneker.Cohere.OpenApiClientUtil@4.0.124
