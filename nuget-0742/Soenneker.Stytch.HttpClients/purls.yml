@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.Stytch.HttpClients@11.0.194
 - pkg:nuget/Soenneker.Stytch.HttpClients@11.0.195
 - pkg:nuget/Soenneker.Stytch.HttpClients@11.0.204
+- pkg:nuget/Soenneker.Stytch.HttpClients@11.0.209
 - pkg:nuget/Soenneker.Stytch.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Stytch.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Stytch.HttpClients@4.0.108
