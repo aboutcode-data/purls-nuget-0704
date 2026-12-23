@@ -16,6 +16,9 @@
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@4.8.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.1.1
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.13.0
+- pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.14.1
+- pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.14.2
+- pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.15.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.4.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.5.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Catalog@5.9.1
