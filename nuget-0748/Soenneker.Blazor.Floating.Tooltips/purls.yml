@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.1054
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.1063
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.1068
+- pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.1072
+- pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.1073
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.825
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.831
 - pkg:nuget/Soenneker.Blazor.Floating.Tooltips@11.0.833
