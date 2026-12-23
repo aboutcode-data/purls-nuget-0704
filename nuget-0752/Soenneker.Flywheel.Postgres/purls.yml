@@ -51,6 +51,8 @@
 - pkg:nuget/Soenneker.Flywheel.Postgres@11.0.756
 - pkg:nuget/Soenneker.Flywheel.Postgres@11.0.760
 - pkg:nuget/Soenneker.Flywheel.Postgres@11.0.775
+- pkg:nuget/Soenneker.Flywheel.Postgres@11.0.777
+- pkg:nuget/Soenneker.Flywheel.Postgres@11.0.779
 - pkg:nuget/Soenneker.Flywheel.Postgres@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Postgres@5.0.106
 - pkg:nuget/Soenneker.Flywheel.Postgres@5.0.114
