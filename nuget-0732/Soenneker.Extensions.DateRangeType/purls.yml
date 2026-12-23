@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.915
 - pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.920
 - pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.924
+- pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.945
+- pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.947
+- pkg:nuget/Soenneker.Extensions.DateRangeType@11.0.948
 - pkg:nuget/Soenneker.Extensions.DateRangeType@3.0.1
 - pkg:nuget/Soenneker.Extensions.DateRangeType@3.0.10
 - pkg:nuget/Soenneker.Extensions.DateRangeType@3.0.100
