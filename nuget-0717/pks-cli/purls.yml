@@ -56,6 +56,13 @@
 - pkg:nuget/pks-cli@7.19.0
 - pkg:nuget/pks-cli@7.2.0
 - pkg:nuget/pks-cli@7.22.0-preview.406
+- pkg:nuget/pks-cli@7.22.0-preview.410
+- pkg:nuget/pks-cli@7.24.1-preview.420
+- pkg:nuget/pks-cli@7.24.1-preview.421
+- pkg:nuget/pks-cli@7.27.1-preview.433
+- pkg:nuget/pks-cli@7.31.0-preview.442
+- pkg:nuget/pks-cli@7.37.1-preview.480
+- pkg:nuget/pks-cli@7.38.0
 - pkg:nuget/pks-cli@7.5.0-preview.352
 - pkg:nuget/pks-cli@7.7.0-preview.365
 - pkg:nuget/pks-cli@7.8.0
