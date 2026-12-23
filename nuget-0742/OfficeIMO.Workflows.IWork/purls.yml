@@ -1,3 +1,4 @@
 - pkg:nuget/OfficeIMO.Workflows.IWork@3.4.5
 - pkg:nuget/OfficeIMO.Workflows.IWork@3.5.3
 - pkg:nuget/OfficeIMO.Workflows.IWork@3.6.1
+- pkg:nuget/OfficeIMO.Workflows.IWork@4.0.0
