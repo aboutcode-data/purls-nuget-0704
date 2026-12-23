@@ -16,6 +16,8 @@
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@11.0.581
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@11.0.585
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@11.0.586
+- pkg:nuget/Soenneker.Extensions.Dtos.Email@11.0.589
+- pkg:nuget/Soenneker.Extensions.Dtos.Email@11.0.590
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@3.0.1
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@3.0.10
 - pkg:nuget/Soenneker.Extensions.Dtos.Email@3.0.100
