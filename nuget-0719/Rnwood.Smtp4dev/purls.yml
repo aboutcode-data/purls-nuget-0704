@@ -1184,3 +1184,4 @@
 - pkg:nuget/Rnwood.Smtp4dev@3.9.1-ci20250923106%2Bpr1665
 - pkg:nuget/Rnwood.Smtp4dev@3.9.1-ci20250923107%2Bpr1467
 - pkg:nuget/Rnwood.Smtp4dev@3.9.1-ci20250923110%2Bpr1605
+- pkg:nuget/Rnwood.Smtp4dev@4.0.0-ci20261227294
