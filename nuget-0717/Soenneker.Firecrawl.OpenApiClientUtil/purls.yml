@@ -5,6 +5,17 @@
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.254
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.256
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.269
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.275
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.276
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.282
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.301
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.303
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.314
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.320
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.321
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.325
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.327
+- pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@11.0.329
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@4.0.102
 - pkg:nuget/Soenneker.Firecrawl.OpenApiClientUtil@4.0.103

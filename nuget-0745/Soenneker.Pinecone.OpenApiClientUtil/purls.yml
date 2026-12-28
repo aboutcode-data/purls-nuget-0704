@@ -9,6 +9,14 @@
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.204
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.206
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.209
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.213
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.220
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.221
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.223
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.224
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.239
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.254
+- pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@11.0.255
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@4.0.113
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@4.0.116
 - pkg:nuget/Soenneker.Pinecone.OpenApiClientUtil@4.0.125

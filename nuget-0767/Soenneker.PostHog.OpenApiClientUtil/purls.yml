@@ -7,6 +7,14 @@
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.223
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.224
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.227
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.237
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.238
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.244
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.259
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.266
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.270
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.279
+- pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@11.0.283
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@4.0.120
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@4.0.143
 - pkg:nuget/Soenneker.PostHog.OpenApiClientUtil@4.0.145
