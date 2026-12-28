@@ -5,6 +5,7 @@
 - pkg:nuget/DNTFrameworkCore.FluentValidation@1.1.1
 - pkg:nuget/DNTFrameworkCore.FluentValidation@1.2.0
 - pkg:nuget/DNTFrameworkCore.FluentValidation@1.9.0
+- pkg:nuget/DNTFrameworkCore.FluentValidation@11.0.0
 - pkg:nuget/DNTFrameworkCore.FluentValidation@2.0.0
 - pkg:nuget/DNTFrameworkCore.FluentValidation@2.1.0
 - pkg:nuget/DNTFrameworkCore.FluentValidation@3.0.0
