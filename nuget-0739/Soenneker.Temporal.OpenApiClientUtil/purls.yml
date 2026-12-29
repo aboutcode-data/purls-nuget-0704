@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@11.0.274
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@11.0.281
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@11.0.283
+- pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@11.0.291
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@4.0.102
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Temporal.OpenApiClientUtil@4.0.125
