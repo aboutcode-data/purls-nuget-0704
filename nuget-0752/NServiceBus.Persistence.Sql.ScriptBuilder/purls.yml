@@ -98,3 +98,4 @@
 - pkg:nuget/NServiceBus.Persistence.Sql.ScriptBuilder@8.3.3
 - pkg:nuget/NServiceBus.Persistence.Sql.ScriptBuilder@8.3.6
 - pkg:nuget/NServiceBus.Persistence.Sql.ScriptBuilder@9.0.8
+- pkg:nuget/NServiceBus.Persistence.Sql.ScriptBuilder@9.1.2
