@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@11.0.1506
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@11.0.1509
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@11.0.1511
+- pkg:nuget/Soenneker.Extensions.HttpRequestMessage@11.0.1513
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@2.1.1
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@2.1.10
 - pkg:nuget/Soenneker.Extensions.HttpRequestMessage@2.1.100
