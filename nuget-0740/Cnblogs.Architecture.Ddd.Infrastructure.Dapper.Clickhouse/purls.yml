@@ -52,3 +52,4 @@
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.Dapper.Clickhouse@22.0.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.Dapper.Clickhouse@22.1.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.Dapper.Clickhouse@22.3.0
+- pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.Dapper.Clickhouse@22.3.3
