@@ -31,4 +31,5 @@
 - pkg:nuget/XImage.BarcodeGenerator.Source.GS1.DataBar@12.3.5.74
 - pkg:nuget/XImage.BarcodeGenerator.Source.GS1.DataBar@12.3.5.79
 - pkg:nuget/XImage.BarcodeGenerator.Source.GS1.DataBar@12.3.5.8
+- pkg:nuget/XImage.BarcodeGenerator.Source.GS1.DataBar@12.3.5.81
 - pkg:nuget/XImage.BarcodeGenerator.Source.GS1.DataBar@12.3.5.9
