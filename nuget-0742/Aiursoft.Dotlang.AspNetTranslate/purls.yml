@@ -1,6 +1,7 @@
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.100
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.101
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.102
+- pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.117
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.22
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.25
 - pkg:nuget/Aiursoft.Dotlang.AspNetTranslate@10.0.35
