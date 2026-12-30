@@ -163,3 +163,4 @@
 - pkg:nuget/WolverineFx.MQTT@7.0.0-rc.4
 - pkg:nuget/WolverineFx.MQTT@7.0.0-rc.8
 - pkg:nuget/WolverineFx.MQTT@7.1.0
+- pkg:nuget/WolverineFx.MQTT@7.4.4
