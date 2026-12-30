@@ -1,2 +1,5 @@
 - pkg:nuget/WidBar.SDK@1.0.0
 - pkg:nuget/WidBar.SDK@1.0.7
+- pkg:nuget/WidBar.SDK@2.2.3
+- pkg:nuget/WidBar.SDK@2.3.8
+- pkg:nuget/WidBar.SDK@2.4.0
