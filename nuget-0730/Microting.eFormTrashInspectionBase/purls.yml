@@ -196,6 +196,7 @@
 - pkg:nuget/Microting.eFormTrashInspectionBase@10.0.21
 - pkg:nuget/Microting.eFormTrashInspectionBase@10.0.36
 - pkg:nuget/Microting.eFormTrashInspectionBase@10.0.40
+- pkg:nuget/Microting.eFormTrashInspectionBase@11.1.0
 - pkg:nuget/Microting.eFormTrashInspectionBase@2.0.0
 - pkg:nuget/Microting.eFormTrashInspectionBase@2.0.1
 - pkg:nuget/Microting.eFormTrashInspectionBase@2.0.10
