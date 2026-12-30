@@ -22,3 +22,4 @@
 - pkg:nuget/Shiny.Blazor.Controls.Office@2.4.0-beta-0002
 - pkg:nuget/Shiny.Blazor.Controls.Office@2.4.0-beta-0007
 - pkg:nuget/Shiny.Blazor.Controls.Office@2.4.0-beta-0009
+- pkg:nuget/Shiny.Blazor.Controls.Office@3.2.2
