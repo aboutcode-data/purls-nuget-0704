@@ -42,6 +42,14 @@
 - pkg:nuget/WoofWare.Myriad.Plugins@10.2.9
 - pkg:nuget/WoofWare.Myriad.Plugins@10.4.1
 - pkg:nuget/WoofWare.Myriad.Plugins@10.5.1
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.10
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.11
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.12
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.13
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.14
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.15
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.16
+- pkg:nuget/WoofWare.Myriad.Plugins@11.0.9
 - pkg:nuget/WoofWare.Myriad.Plugins@2.0.1
 - pkg:nuget/WoofWare.Myriad.Plugins@2.0.2
 - pkg:nuget/WoofWare.Myriad.Plugins@2.0.3
