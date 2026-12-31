@@ -85,4 +85,5 @@
 - pkg:nuget/Senparc.Ncf.Service@0.7.3-beta6
 - pkg:nuget/Senparc.Ncf.Service@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.Service@0.9.1-beta6
+- pkg:nuget/Senparc.Ncf.Service@1.0.2-preview.3
 - pkg:nuget/Senparc.Ncf.Service@10.8.4250-official
