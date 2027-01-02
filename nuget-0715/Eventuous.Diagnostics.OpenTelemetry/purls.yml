@@ -68,3 +68,4 @@
 - pkg:nuget/Eventuous.Diagnostics.OpenTelemetry@1.0.0-alpha.0.12
 - pkg:nuget/Eventuous.Diagnostics.OpenTelemetry@1.0.0-alpha.0.19
 - pkg:nuget/Eventuous.Diagnostics.OpenTelemetry@1.0.0-alpha.0.23
+- pkg:nuget/Eventuous.Diagnostics.OpenTelemetry@1.0.0-alpha.0.35
