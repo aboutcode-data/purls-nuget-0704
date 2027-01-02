@@ -60,3 +60,5 @@
 - pkg:nuget/Eventuous.Gateway@1.0.0-alpha.0.19
 - pkg:nuget/Eventuous.Gateway@1.0.0-alpha.0.22
 - pkg:nuget/Eventuous.Gateway@1.0.0-alpha.0.23
+- pkg:nuget/Eventuous.Gateway@1.0.0-alpha.0.30
+- pkg:nuget/Eventuous.Gateway@1.0.0-alpha.0.35
