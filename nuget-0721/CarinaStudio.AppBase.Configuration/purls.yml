@@ -188,4 +188,6 @@
 - pkg:nuget/CarinaStudio.AppBase.Configuration@2.3.3.722
 - pkg:nuget/CarinaStudio.AppBase.Configuration@2.4.10.1101
 - pkg:nuget/CarinaStudio.AppBase.Configuration@2.4.15.1224
+- pkg:nuget/CarinaStudio.AppBase.Configuration@2.4.16.102
+- pkg:nuget/CarinaStudio.AppBase.Configuration@2.4.17.102
 - pkg:nuget/CarinaStudio.AppBase.Configuration@2.4.4.722-preview
