@@ -1,4 +1,5 @@
 - pkg:nuget/MusselCalendar@1.0.0
+- pkg:nuget/MusselCalendar@2.10.0
 - pkg:nuget/MusselCalendar@2.2.0
 - pkg:nuget/MusselCalendar@2.5.0
 - pkg:nuget/MusselCalendar@2.6.0
