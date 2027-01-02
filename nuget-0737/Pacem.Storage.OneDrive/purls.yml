@@ -13,3 +13,4 @@
 - pkg:nuget/Pacem.Storage.OneDrive@1.1.0
 - pkg:nuget/Pacem.Storage.OneDrive@1.1.1-bessel
 - pkg:nuget/Pacem.Storage.OneDrive@2.0.0-alpoge
+- pkg:nuget/Pacem.Storage.OneDrive@2.0.1-bernini
